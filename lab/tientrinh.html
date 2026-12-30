@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buổi 3: Ai mở ai</title><link rel="stylesheet" href="ts/style.css"><link rel="stylesheet" href="ts/tu0.css"><link rel="stylesheet" href="ts/vo.css"></head>
+<body data-cur="gsv-tientrinh" class=""><main class="vo-trang"><article><header class="dau"><h1>Buổi 3: Ai mở ai</h1><p>Cậu không mở bức thư. Vậy mà máy vẫn chậm. Có đường vào thứ hai.</p></header><p><strong>Hệ thống SV:</strong> <em>Kiếp trước ta tưởng chỉ có một cửa. Không. Kẻ này cẩn thận, nó mở hai cửa.</em></p>
+<h2 id="m1">File và tiến trình</h2>
+<p>Công thức nấu xôi là <strong>file</strong>. Chõ xôi đang hấp là <strong><dfn tabindex="0" data-g="Một chương trình đang chạy. File nằm yên trên ổ đĩa, mở lên thì thành tiến trình.">tiến trình</dfn></strong>. Mỗi chõ đều có người bắc lên bếp: chương trình mở ra nó gọi là <strong><dfn tabindex="0" data-g="Chương trình đã mở ra chương trình này. Biết ai mở ai thường đủ để thấy chuyện lạ.">tiến trình mẹ</dfn></strong>.</p>
+<p>Bấm biểu tượng trên màn hình thì mẹ là <code>explorer.exe</code>. Chuyện bình thường.</p>
+<h2 id="m2">Ba chỗ để soi</h2>
+<div class="bangc" tabindex="0"><table>
+<thead>
+<tr>
+<th>Soi gì</th>
+<th>Bình thường</th>
+<th>Đáng ngờ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tên</strong></td>
+<td><code>svchost.exe</code></td>
+<td><code>svhost.exe</code>: thiếu chữ c</td>
+</tr>
+<tr>
+<td><strong>Chỗ nằm</strong></td>
+<td><code>C:\Windows\System32</code>, <code>C:\Program Files</code></td>
+<td><code>Temp</code>, <code>Downloads</code>, ổ USB</td>
+</tr>
+<tr>
+<td><strong>Mẹ</strong></td>
+<td><code>services.exe</code> mở <code>svchost.exe</code></td>
+<td>Một phần mềm tải nhạc mở nó</td>
+</tr>
+</tbody>
+</table></div>
+<section class="thu" data-kieu="cay" data-so="1"><p class="thu-ten"><b>Ví dụ: máy của bạn phòng 5, năm ngoái</b><span class="thu-dem"></span></p><p>Bấm từng chương trình để xem chi tiết. Đánh dấu <strong>ba</strong> chương trình có vấn đề.</p><div class="thu-than"><noscript>Ô này cần bật JavaScript.</noscript></div><script type="application/json">{"kieu": "cay", "ten": "Ví dụ: máy của bạn phòng 5, năm ngoái", "dan": "<p>Bấm từng chương trình để xem chi tiết. Đánh dấu <strong>ba<\/strong> chương trình có vấn đề.<\/p>", "cay": [{"ten": "explorer.exe", "gio": "08:01", "nguoi": "phong5", "o": "C:\\Windows", "giup": "Màn hình nền.", "con": [{"ten": "chrome.exe", "gio": "08:05", "nguoi": "phong5", "o": "C:\\Program Files\\Google\\Chrome", "giup": "Trình duyệt. 23 thẻ đang mở, 19 thẻ là bài tập chưa làm."}, {"ten": "Zalo.exe", "gio": "08:02", "nguoi": "phong5", "o": "C:\\Users\\phong5\\AppData\\Local\\Programs\\Zalo", "giup": "Có chữ ký của hãng. Nằm trong AppData nhưng bình thường."}]}, {"ten": "TaiNhacMienPhi.exe", "gio": "08:01", "nguoi": "phong5", "nghi": true, "o": "E:\\TaiNhacMienPhi", "lenh": "E:\\TaiNhacMienPhi\\TaiNhacMienPhi.exe /an", "giup": "Phần mềm tải nhạc chép từ USB. Chữ <code>/an<\/code> nghĩa là chạy ẩn.", "con": [{"ten": "svhost.exe", "gio": "08:01", "nguoi": "phong5", "nghi": true, "o": "C:\\Users\\phong5\\AppData\\Local\\Temp", "giup": "Đọc từng chữ cái.", "con": [{"ten": "cmd.exe", "gio": "08:19", "nguoi": "phong5", "nghi": true, "o": "C:\\Windows\\System32", "lenh": "cmd.exe /c copy \"Login Data\" %TEMP%\\a.zip", "giup": "Đồ thật của Windows. Nhìn xem ai mở nó và nó đang chép cái gì: <code>Login Data<\/code> là kho mật khẩu của trình duyệt."}]}]}, {"ten": "services.exe", "gio": "08:00", "nguoi": "SYSTEM", "o": "C:\\Windows\\System32", "con": [{"ten": "svchost.exe", "gio": "08:00", "nguoi": "SYSTEM", "o": "C:\\Windows\\System32", "giup": "Đúng tên, đúng chỗ, đúng mẹ."}]}], "xong": "<p>Ví dụ này dễ vì cái tên viết sai. Gặp kẻ cẩn thận thì tên đúng từng chữ, phải nhìn chỗ nằm, chữ ký và mẹ của nó.<\/p>"}</script></section>
+<h2 id="m3">Thấy máy nhiễm thì làm gì trước</h2>
+<ol>
+<li><strong>Rút mạng ngay</strong>, để nó hết đường gọi về.</li>
+<li><strong>Đừng tắt máy, đừng xóa gì.</strong> Tắt là mất dấu vết trong bộ nhớ, xóa là mất bằng chứng.</li>
+<li>Đổi mật khẩu <strong>từ một máy khác sạch</strong>.</li>
+</ol>
+<section class="thu" data-kieu="chon" data-so="2"><p class="thu-ten"><b>Xử lý máy nhiễm</b><span class="thu-dem"></span></p><div class="thu-than"><noscript>Ô này cần bật JavaScript.</noscript></div><script type="application/json">{"kieu": "chon", "ten": "Xử lý máy nhiễm", "cau": [{"de": "Vừa thấy mã độc đang chép kho mật khẩu. Việc đầu tiên là gì?", "chon": ["Xóa file mã độc cho sạch", "Rút mạng, để máy bật nguyên đó", "Tắt máy cho nó khỏi chạy"], "vi_sao": "<p>Rút mạng là chặn chảy máu. Tắt hay xóa thì mất dấu để tìm ra người bỏ nó vào.<\/p>", "dung": 1}, {"de": "Mật khẩu đã lưu trong trình duyệt coi như lộ. Đổi mật khẩu ở đâu?", "chon": ["Từ một máy khác sạch", "Không cần đổi, nó chỉ chép thôi", "Ngay trên laptop này cho nhanh"], "vi_sao": "<p>Gõ mật khẩu mới trên máy đang nhiễm là đưa nốt mật khẩu mới.<\/p>", "dung": 0}]}</script></section>
+<h2 id="m4">Trong Task Manager</h2>
+<ul>
+<li>Chuột phải vào dòng, chọn <strong>Properties</strong>: nhà phát hành, vị trí, tiến trình mẹ, câu lệnh.</li>
+<li>Tab <strong>Details</strong> có cột câu lệnh. Đồ thật của Windows vẫn bị mượn làm việc xấu, lộ ở câu lệnh.</li>
+<li>Ngốn CPU không phải là tội. Không chữ ký cũng chưa phải là tội.</li>
+</ul></article></main>
+<div class="vo-chan" role="status"><span id="vc-c">Đọc xong thì bắt tay vào việc. Đọc bài không có điểm.</span><i><b id="vc-t"></b></i><button id="vc-n" type="button">Vào việc</button></div>
+<script>
+(function(){var MA="tientrinh",xong=false;function gui(o){parent.postMessage(Object.assign({gsv:1,ma:MA},o),'*')}
+window.xongBai=function(){if(xong||MA.indexOf('x-'))return;xong=true;var s=0;try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf('tu0:sai:thu-gsv-'+MA+'-')===0)s++}catch(e){}gui({xong:1,sai:s});document.querySelector('.vo-chan').classList.add('xong');document.getElementById('vc-c').textContent='Xong hết rồi.';document.getElementById('vc-t').style.width='100%';document.getElementById('vc-n').hidden=false};
+document.getElementById('vc-n').onclick=function(){gui(MA.indexOf('x-')?{thi:1}:{dong:1})};
+addEventListener('keydown',function(e){if(e.key==='Escape')gui({dong:1})});
+addEventListener('load',function(){var O=[].slice.call(document.querySelectorAll('.thu-dem'));function ve(){var a=0,b=0;O.forEach(function(x){var m=/(\d+)\/(\d+)/.exec(x.textContent);if(m){a+=+m[1];b+=+m[2]}});if(!xong)document.getElementById('vc-t').style.width=(b?100*a/b:0)+'%';if(b&&a>=b)window.xongBai()}ve();var q=new MutationObserver(ve);O.forEach(function(x){q.observe(x,{childList:true,characterData:true,subtree:true})});gui({mo:1})});
+})();</script><script src="ts/du-lieu.js"></script><script src="ts/loi.js"></script><script src="ts/may.js"></script><script src="ts/o.js"></script><script src="ts/thu.js"></script></body></html>

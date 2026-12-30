@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buổi 6: Máy chủ câu lạc bộ</title><link rel="stylesheet" href="ts/style.css"><link rel="stylesheet" href="ts/tu0.css"><link rel="stylesheet" href="ts/vo.css"></head>
+<body data-cur="gsv-nhatky" class=""><main class="vo-trang"><article><header class="dau"><h1>Buổi 6: Máy chủ câu lạc bộ</h1><p>Trang học bổng giả từng nằm nhờ trên máy chủ của trường. Ai đưa nó lên?</p></header><p><strong>Hệ thống SV:</strong> <em>Kẻ này tiết kiệm. Hắn thử trang giả trên máy chủ miễn phí trước khi thuê chỗ. Máy chủ miễn phí gần nhất là của câu lạc bộ Lá Chắn. Trớ trêu chưa.</em></p>
+<h2 id="m1">Năm lệnh đủ dùng</h2>
+<div class="bangc" tabindex="0"><table>
+<thead>
+<tr>
+<th>Lệnh</th>
+<th>Làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cat file</code></td>
+<td>In cả file</td>
+</tr>
+<tr>
+<td><code>grep "chữ" file</code></td>
+<td>Chỉ lấy dòng có chữ đó. Thêm <code>-v</code> là bỏ dòng có chữ đó</td>
+</tr>
+<tr>
+<td><code>lệnh1 | lệnh2</code></td>
+<td>Đưa kết quả lệnh 1 cho lệnh 2</td>
+</tr>
+<tr>
+<td><code>wc -l</code></td>
+<td>Đếm dòng</td>
+</tr>
+<tr>
+<td><code>sort</code>, <code>uniq -c</code></td>
+<td>Xếp lại rồi đếm từng loại</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trong <code>auth.log</code>: <code>Failed password</code> là sai mật khẩu, <code>Accepted password</code> là vào được, <code>COMMAND=</code> là lệnh chạy bằng quyền cao nhất.</p>
+<h2 id="m2">Ba câu phải tự hỏi</h2>
+<ol>
+<li>Tài khoản nào vào được, từ địa chỉ nào, lúc mấy giờ?</li>
+<li>Vào rồi làm gì? Có xóa dấu vết không? Kẻ xóa một tệp thường quên tệp khác.</li>
+<li>Log biết <strong>tài khoản</strong>, không biết <strong>ngón tay</strong>. Người mở cửa phòng cũng chưa chắc là người ngồi vào ghế.</li>
+</ol></article></main>
+<div class="vo-chan" role="status"><span id="vc-c">Đọc xong thì bắt tay vào việc. Đọc bài không có điểm.</span><i><b id="vc-t"></b></i><button id="vc-n" type="button">Vào việc</button></div>
+<script>
+(function(){var MA="nhatky",xong=false;function gui(o){parent.postMessage(Object.assign({gsv:1,ma:MA},o),'*')}
+window.xongBai=function(){if(xong||MA.indexOf('x-'))return;xong=true;var s=0;try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf('tu0:sai:thu-gsv-'+MA+'-')===0)s++}catch(e){}gui({xong:1,sai:s});document.querySelector('.vo-chan').classList.add('xong');document.getElementById('vc-c').textContent='Xong hết rồi.';document.getElementById('vc-t').style.width='100%';document.getElementById('vc-n').hidden=false};
+document.getElementById('vc-n').onclick=function(){gui(MA.indexOf('x-')?{thi:1}:{dong:1})};
+addEventListener('keydown',function(e){if(e.key==='Escape')gui({dong:1})});
+addEventListener('load',function(){var O=[].slice.call(document.querySelectorAll('.thu-dem'));function ve(){var a=0,b=0;O.forEach(function(x){var m=/(\d+)\/(\d+)/.exec(x.textContent);if(m){a+=+m[1];b+=+m[2]}});if(!xong)document.getElementById('vc-t').style.width=(b?100*a/b:0)+'%';if(b&&a>=b)window.xongBai()}ve();var q=new MutationObserver(ve);O.forEach(function(x){q.observe(x,{childList:true,characterData:true,subtree:true})});gui({mo:1})});
+})();</script><script src="ts/du-lieu.js"></script><script src="ts/loi.js"></script><script src="ts/may.js"></script><script src="ts/o.js"></script><script src="ts/thu.js"></script></body></html>

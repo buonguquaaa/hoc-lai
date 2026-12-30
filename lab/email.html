@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buổi 2: Bức thư học bổng</title><link rel="stylesheet" href="ts/style.css"><link rel="stylesheet" href="ts/tu0.css"><link rel="stylesheet" href="ts/vo.css"></head>
+<body data-cur="gsv-email" class=""><main class="vo-trang"><article><header class="dau"><h1>Buổi 2: Bức thư học bổng</h1><p>Kiếp trước cậu mở nó lúc 21:14 thứ Ba. Lần này, đọc trước khi bấm.</p></header><p><strong>Hệ thống SV:</strong> <em>Tên người gửi giống tên trên thẻ sinh viên mượn. Muốn ghi gì thì ghi.</em></p>
+<h2 id="m1">Ba câu để soi một bức thư</h2>
+<ol>
+<li><strong>Ai gửi thật?</strong> Địa chỉ trong dấu <code>&lt; &gt;</code>, phần sau <code>@</code>.</li>
+<li><strong>Nó muốn mình làm gì?</strong> Mở file, bấm link, đưa mã.</li>
+<li><strong>Nó ép bằng gì?</strong> Gấp, sợ, hoặc món hời.</li>
+</ol>
+<h2 id="m2">Đọc tên miền</h2>
+<p>Trường Đại học FPT dùng <code>daihocfpt.example</code>. Tên miền đọc từ <strong>phải sang trái</strong>:</p>
+<div class="bangc" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tên miền</th>
+<th>Của ai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mail.daihocfpt.example</code></td>
+<td>Của trường: gốc là <code>daihocfpt.example</code></td>
+</tr>
+<tr>
+<td><code>daihocfpt-hocbong.example</code></td>
+<td><strong>Người khác</strong>: gốc là <code>daihocfpt-hocbong.example</code></td>
+</tr>
+<tr>
+<td><code>daihocfpt.example.nhanthuong.example</code></td>
+<td><strong>Người khác</strong>: gốc là <code>nhanthuong.example</code></td>
+</tr>
+</tbody>
+</table></div>
+<aside class="o o-canh-bao"><p class="o-ten">Cẩn thận</p><p>Các con dấu SPF, DKIM, DMARC đạt chỉ nói thư đúng là từ tên miền đó. Không nói tên miền đó tử tế.</p></aside>
+<h2 id="m3">Soi mà không bấm</h2>
+<ul>
+<li><strong>Rê chuột</strong> lên link, nhìn nơi dẫn tới ở thanh dưới cùng. Chữ hiện ra không có giá trị.</li>
+<li><strong>Xem nguồn thư</strong>: địa chỉ gửi thật, nơi trả lời, máy gửi, các con dấu.</li>
+<li>Giọng gấp gáp là dấu hiệu, chưa phải bằng chứng. Thư thật cũng giục.</li>
+<li>Thư từ địa chỉ thật của bạn bè vẫn có thể là giả, nếu hộp thư của họ đã mất.</li>
+</ul></article></main>
+<div class="vo-chan" role="status"><span id="vc-c">Đọc xong thì bắt tay vào việc. Đọc bài không có điểm.</span><i><b id="vc-t"></b></i><button id="vc-n" type="button">Vào việc</button></div>
+<script>
+(function(){var MA="email",xong=false;function gui(o){parent.postMessage(Object.assign({gsv:1,ma:MA},o),'*')}
+window.xongBai=function(){if(xong||MA.indexOf('x-'))return;xong=true;var s=0;try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf('tu0:sai:thu-gsv-'+MA+'-')===0)s++}catch(e){}gui({xong:1,sai:s});document.querySelector('.vo-chan').classList.add('xong');document.getElementById('vc-c').textContent='Xong hết rồi.';document.getElementById('vc-t').style.width='100%';document.getElementById('vc-n').hidden=false};
+document.getElementById('vc-n').onclick=function(){gui(MA.indexOf('x-')?{thi:1}:{dong:1})};
+addEventListener('keydown',function(e){if(e.key==='Escape')gui({dong:1})});
+addEventListener('load',function(){var O=[].slice.call(document.querySelectorAll('.thu-dem'));function ve(){var a=0,b=0;O.forEach(function(x){var m=/(\d+)\/(\d+)/.exec(x.textContent);if(m){a+=+m[1];b+=+m[2]}});if(!xong)document.getElementById('vc-t').style.width=(b?100*a/b:0)+'%';if(b&&a>=b)window.xongBai()}ve();var q=new MutationObserver(ve);O.forEach(function(x){q.observe(x,{childList:true,characterData:true,subtree:true})});gui({mo:1})});
+})();</script><script src="ts/du-lieu.js"></script><script src="ts/loi.js"></script><script src="ts/may.js"></script><script src="ts/o.js"></script><script src="ts/thu.js"></script></body></html>

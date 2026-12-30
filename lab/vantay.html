@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buổi 4: Vân tay của file</title><link rel="stylesheet" href="ts/style.css"><link rel="stylesheet" href="ts/tu0.css"><link rel="stylesheet" href="ts/vo.css"></head>
+<body data-cur="gsv-vantay" class=""><main class="vo-trang"><article><header class="dau"><h1>Buổi 4: Vân tay của file</h1><p>Hai file cùng tên, cùng biểu tượng, cùng dung lượng. Có phải là một không?</p></header><p><strong>Hệ thống SV:</strong> <em>Tùng chép ở tiệm Phong Cyber. Vậy bản ở tiệm có độc không? Đừng hỏi miệng. Hỏi vân tay.</em></p>
+<p><dfn tabindex="0" data-g="Dấu vân tay của file: một chuỗi ký tự tính từ nội dung. File đổi một chữ là chuỗi đổi hẳn.">Mã băm</dfn> (hash) là một chuỗi ký tự tính ra từ <strong>nội dung</strong> file. Hai file giống nhau từng chữ thì mã băm giống nhau. Khác một dấu chấm là khác hẳn.</p>
+<p>Trên Linux, lệnh là <code>sha256sum tên-file</code>. Trên Windows: <code>Get-FileHash tên-file</code> trong PowerShell.</p>
+<h2 id="m1">Dùng thế nào</h2>
+<ul>
+<li><code>sha256sum tệp</code> tính vân tay. <code>grep chữ tệp</code> tìm vân tay đó trong một danh sách.</li>
+<li><strong>0 trên 72 nghĩa là chưa ai thấy độc.</strong> Mã độc mới nào cũng từng như vậy. Vài hôm sau tra lại, con số có thể khác hẳn.</li>
+<li>Dấu thời gian nói <strong>khi nào</strong>. Nó không nói ai, cũng không nói vì sao.</li>
+</ul></article></main>
+<div class="vo-chan" role="status"><span id="vc-c">Đọc xong thì bắt tay vào việc. Đọc bài không có điểm.</span><i><b id="vc-t"></b></i><button id="vc-n" type="button">Vào việc</button></div>
+<script>
+(function(){var MA="vantay",xong=false;function gui(o){parent.postMessage(Object.assign({gsv:1,ma:MA},o),'*')}
+window.xongBai=function(){if(xong||MA.indexOf('x-'))return;xong=true;var s=0;try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf('tu0:sai:thu-gsv-'+MA+'-')===0)s++}catch(e){}gui({xong:1,sai:s});document.querySelector('.vo-chan').classList.add('xong');document.getElementById('vc-c').textContent='Xong hết rồi.';document.getElementById('vc-t').style.width='100%';document.getElementById('vc-n').hidden=false};
+document.getElementById('vc-n').onclick=function(){gui(MA.indexOf('x-')?{thi:1}:{dong:1})};
+addEventListener('keydown',function(e){if(e.key==='Escape')gui({dong:1})});
+addEventListener('load',function(){var O=[].slice.call(document.querySelectorAll('.thu-dem'));function ve(){var a=0,b=0;O.forEach(function(x){var m=/(\d+)\/(\d+)/.exec(x.textContent);if(m){a+=+m[1];b+=+m[2]}});if(!xong)document.getElementById('vc-t').style.width=(b?100*a/b:0)+'%';if(b&&a>=b)window.xongBai()}ve();var q=new MutationObserver(ve);O.forEach(function(x){q.observe(x,{childList:true,characterData:true,subtree:true})});gui({mo:1})});
+})();</script><script src="ts/du-lieu.js"></script><script src="ts/loi.js"></script><script src="ts/may.js"></script><script src="ts/o.js"></script><script src="ts/thu.js"></script></body></html>

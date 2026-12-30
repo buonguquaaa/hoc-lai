@@ -1,0 +1,6 @@
+/* trang vở của Hệ Thống SV */
+html{scroll-behavior:auto}body{background:#f8f4e6 repeating-linear-gradient(0deg,transparent 0 31px,#dde3f2 31px 32px)!important;background-attachment:local;color:#20233a;margin:0}
+.vo-trang{max-width:940px;margin:0 auto;padding:26px 34px 110px 74px;border-left:2px solid #d8465c99;background:#fbf8ed;min-height:100vh}body.rong .vo-trang{max-width:1240px}
+.vo-trang .dau{margin:0 0 22px;padding:0;border:0}.vo-trang .dau h1{font-size:34px;color:#1f3a9e;margin:0 0 4px;line-height:1.2}.vo-trang .dau p{margin:0;font-size:19px;color:#55587a}
+.vo-chan{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#1f3a9e;color:#fff;display:flex;gap:22px;align-items:center;justify-content:center;padding:11px 20px;font-size:17px}.vo-chan i{display:block;width:240px;height:9px;border-radius:5px;background:#ffffff38;overflow:hidden}.vo-chan i b{display:block;height:100%;width:0;background:#ffdf5a;transition:width .3s}.vo-chan button{font:inherit;font-weight:700;border:0;border-radius:7px;padding:8px 22px;background:#ffdf5a;color:#23210f;cursor:pointer}.vo-chan button[hidden]{display:none}.vo-chan.xong{background:#1d7a55}
+.vo-trang article>*{max-width:none}

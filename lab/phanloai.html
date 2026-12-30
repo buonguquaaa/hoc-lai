@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buổi 7: Khi mọi thứ kêu cùng lúc</title><link rel="stylesheet" href="ts/style.css"><link rel="stylesheet" href="ts/tu0.css"><link rel="stylesheet" href="ts/vo.css"></head>
+<body data-cur="gsv-phanloai" class="rong"><main class="vo-trang"><article><header class="dau"><h1>Buổi 7: Khi mọi thứ kêu cùng lúc</h1><p>Sáng thứ Bảy, điện thoại cậu và nhóm lớp nổ tung thông báo. Bốn chuyện, bốn phiếu.</p></header><p><strong>Hệ thống SV:</strong> <em>Kẻ đó thấy cậu không cắn câu nên tung hết lưới ra một lượt. Hắn muốn cậu cuống. Đừng cho hắn toại nguyện.</em></p>
+<p>Mỗi cảnh báo có ba thẻ: xem chi tiết, tìm log, tra cứu. Đi đủ <strong>năm bước</strong>: chuyện gì, ở đâu và ai, có thường không, trước và sau, rồi mới chốt.</p>
+<h2 id="m1">Năm bước cho mỗi cảnh báo</h2>
+<ol>
+<li><strong>Chuyện gì?</strong> Cảnh báo nói điều gì đã xảy ra. Nó có xảy ra thật không?</li>
+<li><strong>Ở đâu, ai?</strong> Máy nào, tài khoản nào, địa chỉ nào. Tra từng cái.</li>
+<li><strong>Có thường không?</strong> Tuần trước giờ này nó có làm vậy không. Có lịch, có phiếu nào không.</li>
+<li><strong>Trước và sau.</strong> Nhìn mười phút trước, mười phút sau.</li>
+<li><strong>Chốt.</strong> Tấn công thật, được phép, hay báo nhầm. Đóng, hay chuyển lên.</li>
+</ol>
+<aside class="o o-canh-bao"><p class="o-ten">Cẩn thận</p><p>Đang nghi ai thì càng phải công bằng với người đó. Nghi người trước rồi mới nhìn việc thì việc gì cũng thành xấu.</p></aside>
+<div class="bangc" tabindex="0"><table>
+<thead>
+<tr>
+<th>Bẫy hay gặp</th>
+<th>Nhớ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mức cảnh báo cao</td>
+<td>Mức do luật đặt sẵn, không phải do chuyện nặng thật</td>
+</tr>
+<tr>
+<td>Dung lượng lớn, nửa đêm</td>
+<td>Kẻ trộm làm vậy, mà sao lưu cũng làm vậy</td>
+</tr>
+<tr>
+<td>Tài khoản của bạn làm chuyện xấu</td>
+<td>Bạn có thể là nạn nhân</td>
+</tr>
+</tbody>
+</table></div></article></main>
+<div class="vo-chan" role="status"><span id="vc-c">Đọc xong thì bắt tay vào việc. Đọc bài không có điểm.</span><i><b id="vc-t"></b></i><button id="vc-n" type="button">Vào việc</button></div>
+<script>
+(function(){var MA="phanloai",xong=false;function gui(o){parent.postMessage(Object.assign({gsv:1,ma:MA},o),'*')}
+window.xongBai=function(){if(xong||MA.indexOf('x-'))return;xong=true;var s=0;try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf('tu0:sai:thu-gsv-'+MA+'-')===0)s++}catch(e){}gui({xong:1,sai:s});document.querySelector('.vo-chan').classList.add('xong');document.getElementById('vc-c').textContent='Xong hết rồi.';document.getElementById('vc-t').style.width='100%';document.getElementById('vc-n').hidden=false};
+document.getElementById('vc-n').onclick=function(){gui(MA.indexOf('x-')?{thi:1}:{dong:1})};
+addEventListener('keydown',function(e){if(e.key==='Escape')gui({dong:1})});
+addEventListener('load',function(){var O=[].slice.call(document.querySelectorAll('.thu-dem'));function ve(){var a=0,b=0;O.forEach(function(x){var m=/(\d+)\/(\d+)/.exec(x.textContent);if(m){a+=+m[1];b+=+m[2]}});if(!xong)document.getElementById('vc-t').style.width=(b?100*a/b:0)+'%';if(b&&a>=b)window.xongBai()}ve();var q=new MutationObserver(ve);O.forEach(function(x){q.observe(x,{childList:true,characterData:true,subtree:true})});gui({mo:1})});
+})();</script><script src="ts/du-lieu.js"></script><script src="ts/loi.js"></script><script src="ts/may.js"></script><script src="ts/o.js"></script><script src="ts/thu.js"></script></body></html>
